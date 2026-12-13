@@ -8,6 +8,6 @@
 
 1. Loss overview · 2. Loss heatmap · 3. Inspection list · 4. Meter drill-through · 5. What-if
 
-## Demo flow (bookmarks)
+## Story flow (bookmarks)
 
 Overview → worst feeder → worst DT → inspection list → drill into one meter → what-if rupees recovered.

@@ -1,4 +1,4 @@
-# Problem statement (submission text)
+# Problem statement
 
 | Field | Text |
 | --- | --- |
